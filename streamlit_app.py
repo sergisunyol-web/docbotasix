@@ -108,10 +108,10 @@ def text_chunks(stream):
 
 
 # --- Interfície -----------------------------------------------------------
-st.set_page_config(page_title="DocBot · Documentació tècnica", page_icon="📘", layout="centered")
+st.set_page_config(page_title="SysScribe AI", page_icon="📘", layout="centered")
 
 with st.sidebar:
-    st.header("DocBot")
+    st.header("SysScribe AI - Technical Documentation Assistant")
     st.write("Assistent de documentació tècnica per a sistemes i xarxes.")
     st.markdown("- Genera README, manuals i guies\n- Plantilles de runbooks i procediments\n"
                 "- Revisa fitxers que hi pugis\n- Documenta comandes i configuracions")
@@ -121,7 +121,7 @@ with st.sidebar:
         st.rerun()
     st.caption("Model: Gemini Flash · Gemini API (gratuïta)")
 
-st.title("IsraelGPT")
+st.title("SysScribe")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []   # cada missatge: role, content (es mostra), api (s'envia)
