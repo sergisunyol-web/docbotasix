@@ -1,4 +1,4 @@
-# 📘 DocBot · Assistent de documentació tècnica
+# IsraelGPT V1
 
 Xatbot per a administradors de sistemes que **genera, revisa i millora documentació tècnica**
 (README, manuals, guies d'instal·lació, runbooks, procediments) en format Markdown compatible amb MkDocs.
