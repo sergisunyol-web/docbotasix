@@ -121,7 +121,7 @@ with st.sidebar:
         st.rerun()
     st.caption("Model: Gemini Flash · Gemini API (gratuïta)")
 
-st.title("📘 DocBot · Assistent de documentació tècnica")
+st.title("IsraelGPT")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []   # cada missatge: role, content (es mostra), api (s'envia)
