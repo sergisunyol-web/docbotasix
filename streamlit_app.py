@@ -108,7 +108,7 @@ def text_chunks(stream):
 
 
 # --- Interfície -----------------------------------------------------------
-st.set_page_config(page_title="SysScribe AI - Technical Documentation Assistant", page_icon="✡️", layout="centered")
+st.set_page_config(page_title="SysScribe AI - Technical Documentation Assistant", page_icon="📖", layout="centered")
 
 with st.sidebar:
     st.header("SysScribe AI - Technical Documentation Assistant")
