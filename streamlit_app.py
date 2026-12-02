@@ -111,12 +111,12 @@ def text_chunks(stream):
 st.set_page_config(page_title="DocBot · Documentació tècnica", page_icon="📘", layout="centered")
 
 with st.sidebar:
-    st.header("📘 DocBot")
+    st.header("DocBot")
     st.write("Assistent de documentació tècnica per a sistemes i xarxes.")
     st.markdown("- Genera README, manuals i guies\n- Plantilles de runbooks i procediments\n"
                 "- Revisa fitxers que hi pugis\n- Documenta comandes i configuracions")
     st.caption("Respon en l'idioma en què li escriguis.")
-    if st.button("🗑️ Nova conversa", use_container_width=True):
+    if st.button("Nova conversa", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
     st.caption("Model: Gemini Flash · Gemini API (gratuïta)")
